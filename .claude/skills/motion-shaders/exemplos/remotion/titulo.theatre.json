@@ -1,0 +1,29 @@
+{
+  "definitionVersion": "0.4.0",
+  "revisionHistory": ["exemplo-1"],
+  "sheetsById": {
+    "Cena": {
+      "staticOverrides": { "byObject": {} },
+      "sequence": {
+        "type": "PositionalSequence",
+        "length": 3,
+        "subUnitsPerUnit": 30,
+        "tracksByObject": {
+          "Titulo": {
+            "trackIdByPropPath": { "[\"y\"]": "trY", "[\"opacidade\"]": "trO" },
+            "trackData": {
+              "trY": { "type": "BasicKeyframedTrack", "__debugName": "Titulo:[\"y\"]", "keyframes": [
+                { "id": "y0", "position": 0.2, "connectedRight": true, "handles": [0.5, 1, 0.16, 1], "type": "bezier", "value": 260 },
+                { "id": "y1", "position": 1.2, "connectedRight": true, "handles": [0.3, 1, 0.5, 0], "type": "bezier", "value": 0 }
+              ] },
+              "trO": { "type": "BasicKeyframedTrack", "__debugName": "Titulo:[\"opacidade\"]", "keyframes": [
+                { "id": "o0", "position": 0.2, "connectedRight": true, "handles": [0.5, 1, 0.5, 0], "type": "bezier", "value": 0 },
+                { "id": "o1", "position": 0.8, "connectedRight": true, "handles": [0.5, 1, 0.5, 0], "type": "bezier", "value": 1 }
+              ] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
